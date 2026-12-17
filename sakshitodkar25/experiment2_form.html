@@ -1,0 +1,92 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Form</title>
+</head>
+<body style="background-color: rgb(88, 193, 235);">
+    <h2 style="text-align: center;"> <u>Book Your Trip</u></h2>
+    <form action="">
+        <fieldset>
+            <table>
+                <tr>
+                    <td><b>Name:</b></td>
+                    <td><input type="text" placeholder="enter your name" required></td>
+                
+                </tr>
+                
+                <tr>
+                    <td><label for="emailid"><b>Email Id:</b></label></td>
+                    <td><input type="email" placeholder="abc@gmail.com" required></td>
+                </tr>
+                <tr>
+                    <td><label for="password"><b>Password:</b></label></td>
+                    <td><input type="password" minlength="6" max="10" required></td>
+                </tr>
+                <tr>
+                    <td><label for="mobno"><b>Mobile no:</b></label></td>
+                    <td><input type="tel" maxlength="12" required></td>
+                    
+                </tr>
+                <tr>
+                    <td><label for=""><b>No of Travelers:</b></label></td>
+                    <td><input type="number" value="1" required></td>
+                </tr>
+                <tr>
+                    <td><label for=""><b>Date:</b></label></td>
+                    <td><input type="date" required></td>
+                </tr>
+                <tr>
+                    <td><label for="destination"><b>Choose Destination:</b></label></td>
+                    <td>
+                        <select name="destination">
+                            <option value=""><b>Select your destination</b></option>
+                            <option value="Tirupati">Tirupati</option>
+                            <option value="Ujjain">Ujjain</option>
+                            <option value="Vridavan">vridavan</option>
+                            <option value="Ayodhya">Ayodhya</option>
+                        </select>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="gender"><b>Select Gender:</b></label></td>
+                    <td>
+                    <input type="radio" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" value="female">
+                    <label for="female">Female</label>
+                </td>
+                </tr>
+                <tr>
+                    <td><label for="type"><b>Travel Type:</b></label></td>
+                    <td>
+                        <input type="checkbox" name="type" value="Adventure">
+                        <label for="adventure">Adventure</label>
+                         <input type="checkbox" name="type" value="cultural">
+                        <label for="cultural">Cultural</label>
+                         <input type="checkbox" name="type" value="ecotourism">
+                        <label for="ecotourism">ecotourism</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="idproof"><b>Upload Id Proof: </b></label></td>
+                    <td><input type="file"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="comment"><b>Additional Comments:</b></label></td>
+                        <td>
+                            <textarea name="comments" rows="3" placeholder="add your comments"></textarea>
+                        </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+    <br>
+    <input type="submit" value="Book" style="background-color: rgb(182, 5, 5);">
+    <input type="reset" value="clear" style="background-color: rgb(195, 4, 4);">
+    <marquee behavior="" direction="" style="background-color: rgb(245, 220, 158);">Hurry Up...!! Dashera Bumpper Offer!! 20% Off </marquee>
+</body>
+</html>
